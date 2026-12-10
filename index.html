@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Princess Nieva Diana A. Calo">
+    <link rel="icon" href="data:,">
+    <title>Princess Nieva Diana A. Calo | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="#home" class="logo" id="logo">Portfolio</a>
+
+            <ul id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-toggle" type="button" aria-label="Switch color theme">☀</button>
+            <button id="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <p id="loading-message" role="status">Loading portfolio...</p>
+
+        <p id="error-message" role="alert" hidden>
+            Unable to load portfolio data. Please try again later.
+        </p>
+
+        <div id="portfolio-content" hidden>
+
+            <!-- HOME SECTION -->
+            <section id="home">
+                <div id="hero-content">
+                    <div class="hero-layout">
+                        <div id="hero-text"></div>
+
+                        <div class="hero-photo-wrap">
+                            <img
+                                src="images/profile.jpg"
+                                alt="Portrait of Princess Nieva Diana A. Calo"
+                                class="profile-photo"
+                            >
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ABOUT ME AND EDUCATION -->
+            <section id="about">
+                <div class="about-education-layout">
+
+                    <div id="about-content"></div>
+
+                    <div id="education-content"></div>
+
+                </div>
+            </section>
+
+
+            <!-- SKILLS SECTION -->
+            <section id="skills">
+                <div id="skills-content"></div>
+            </section>
+
+
+            <!-- PROJECTS SECTION -->
+            <section id="projects">
+                <div id="projects-content"></div>
+            </section>
+
+
+            <!-- CONTACT SECTION -->
+            <section id="contact">
+                <div id="contact-content"></div>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer id="footer-content"></footer>
+
+    <button id="back-to-top" type="button" aria-label="Back to top" hidden>
+        ↑
+    </button>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+
+{
+  "personalInfo": {
+    "name": "Princess Nieva Diana A. Calo",
+    "title": "Aspiring Web Developer",
+    "course": "Bachelor of Science in Information Technology",
+    "yearLevel": "Second Year",
+    "school": "Caraga State University - Main Campus",
+    "email": "princessnievadiana@gmail.com",
+    "github": "https://github.com/princesscalo",
+    "description": "I am a second-year Bachelor of Science in Information Technology student at Caraga State University - Main Campus. I am passionate about exploring technology, learning programming, developing my coding skills, and creating websites. I enjoy discovering new things and continuously improving my abilities as an aspiring IT professional."
+  },
+  "about": {
+    "heading": "About Me",
+    "text": "I am an enthusiastic IT student who enjoys learning how technology works and turning ideas into simple, useful digital projects. I am continuously improving my programming and web development skills through hands-on activities and school projects."
+  },
+  "skills": [
+    {
+      "category": "Web Development",
+      "items": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "category": "Programming Languages",
+      "items": ["C", "Python", "PHP"]
+    },
+    {
+      "category": "Database",
+      "items": ["SQL", "JSON", "MySQL"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Student API",
+      "description": "A student API project developed to practice managing student records and working with API operations.",
+      "image": "images/project1.jpg",
+      "technologies": ["PHP", "JSON", "MySQL"],
+      "link": "https://github.com/princesscalo"
+    },
+    {
+      "title": "HTML Calculator",
+      "description": "A simple calculator website that performs basic mathematical operations using an interactive interface.",
+      "image": "images/project2.jpg",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "https://github.com/princesscalo"
+    },
+    {
+      "title": "Student Record Tracker",
+      "description": "A web-based application that allows users to search for student information and display student records in an organized table.",
+      "image": "images/project3.jpg",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "https://github.com/princesscalo"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Information Technology",
+      "school": "Caraga State University - Main Campus",
+      "year": "2025 - Present",
+      "description": "Currently pursuing a second-year degree in Information Technology."
+    }
+  ],
+  "contact": {
+    "heading": "Get In Touch",
+    "message": "Feel free to contact me through email or visit my GitHub profile.",
+    "email": "princessnievadiana@gmail.com",
+    "socials": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/princesscalo"
+      },
+      {
+        "name": "Caraga State University",
+        "url": "https://www.carsu.edu.ph/"
+      }
+    ]
+  },
+  "footer": {
+    "text": "© 2026 Princess Nieva Diana A. Calo. All rights reserved."
+  }
+}
