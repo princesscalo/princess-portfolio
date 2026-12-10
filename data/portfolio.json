@@ -59,14 +59,20 @@
       "description": "Currently pursuing a second-year degree in Information Technology."
     }
   ],
+  
   "contact": {
-  "heading": "Get In Touch",
-  "message": "Feel free to contact me through email or visit my GitHub profile.",
-  "email": "princessnievadiana@gmail.com",
-  "socials": [
-    {
-      "name": "GitHub",
-      "url": "https://github.com/princesscalo"
-    }
-  ]
-},
+    "heading": "Get In Touch",
+    "message": "Feel free to contact me through email or visit my GitHub profile.",
+    "email": "princessnievadiana@gmail.com",
+    "socials": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/princesscalo"
+      }
+    ]
+  },
+  "footer": {
+    "text": "© 2026 Princess Nieva Diana A. Calo. All rights reserved."
+  }
+}
+
