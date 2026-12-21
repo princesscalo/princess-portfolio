@@ -49,6 +49,13 @@
       "image": "images/project3.jpg",
       "technologies": ["HTML", "CSS", "JavaScript"],
       "link": "https://github.com/princesscalo"
+    },
+    {
+      "title": "JSON Demo Project",
+      "description": "A temporary project added to demonstrate dynamic JSON rendering.",
+      "image": "images/project3.jpg",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "https://github.com/princesscalo"
     }
   ],
   "education": [
