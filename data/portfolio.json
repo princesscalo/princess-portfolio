@@ -49,6 +49,13 @@
       "image": "images/project3.jpg",
       "technologies": ["HTML", "CSS", "JavaScript"],
       "link": "https://github.com/princesscalo"
+    },
+    {
+      "title": "JSON Demo Project",
+      "description": "A temporary project added to demonstrate dynamic JSON rendering.",
+      "image": "images/project3.jpg",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "https://github.com/princesscalo"
     }
   ],
   "education": [
@@ -57,13 +64,6 @@
       "school": "Caraga State University - Main Campus",
       "year": "2025 - Present",
       "description": "Currently pursuing a second-year degree in Information Technology."
-    },
-    {
-      "title": "JSON Demo Project",
-      "description": "A temporary project added to demonstrate dynamic JSON rendering.",
-      "image": "images/project3.jpg",
-      "technologies": ["HTML", "CSS", "JavaScript"],
-      "link": "https://github.com/princesscalo"
     }
   ],
   
